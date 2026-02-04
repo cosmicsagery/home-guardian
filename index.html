@@ -28,26 +28,22 @@
             --vintage-red: #FF898E;
         }
         
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
         
         body {
             font-family: 'Roboto Mono', monospace;
             background-color: var(--off-white);
             color: var(--black);
             line-height: 1.6;
+            font-size: 0.95rem;
+            letter-spacing: 0.02em;
         }
         
-        /* Password Gate Styles */
+        /* Password Gate */
         #password-gate {
             position: fixed;
-            top: 0;
-            left: 0;
-            width: 100%;
-            height: 100%;
+            top: 0; left: 0;
+            width: 100%; height: 100%;
             background: var(--sage);
             display: flex;
             align-items: center;
@@ -65,19 +61,21 @@
         }
         
         .gate-logo {
-            font-family: 'Stylebender', serif;
+            font-family: 'Stylebender', Georgia, serif;
             font-size: 2rem;
             color: var(--black);
             margin-bottom: 0.5rem;
+            letter-spacing: 0.05em;
         }
         
         .gate-subtitle {
             font-family: 'Roboto Mono', monospace;
-            font-size: 0.9rem;
-            text-transform: uppercase;
-            letter-spacing: 2px;
+            font-size: 0.8rem;
             color: var(--black);
+            text-transform: uppercase;
+            letter-spacing: 0.2em;
             margin-bottom: 2rem;
+            opacity: 0.8;
         }
         
         .gate-prompt {
@@ -85,43 +83,39 @@
             font-size: 0.85rem;
             color: var(--black);
             margin-bottom: 1rem;
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
         }
         
         #password-input {
-            width: 100%;
-            padding: 0.75rem 1rem;
             font-family: 'Roboto Mono', monospace;
             font-size: 1rem;
+            padding: 12px;
             border: 2px solid var(--sand);
-            border-radius: 4px;
             background: var(--sand-light);
             color: var(--black);
             text-align: center;
+            letter-spacing: 0.2em;
+            width: 250px;
             margin-bottom: 1rem;
         }
         
-        #password-input:focus {
-            outline: none;
-            border-color: var(--sage);
-        }
+        #password-input:focus { outline: none; border-color: var(--sage); }
         
         #submit-btn {
+            font-family: 'Roboto Mono', monospace;
+            font-size: 0.85rem;
+            padding: 12px 30px;
             background: var(--sage);
             color: var(--sand-light);
             border: none;
-            padding: 0.75rem 2rem;
-            font-family: 'Roboto Mono', monospace;
-            font-size: 0.9rem;
             text-transform: uppercase;
-            letter-spacing: 1px;
+            letter-spacing: 0.15em;
             cursor: pointer;
-            border-radius: 4px;
-            transition: opacity 0.2s;
+            transition: all 0.3s ease;
         }
         
-        #submit-btn:hover {
-            opacity: 0.9;
-        }
+        #submit-btn:hover { opacity: 0.9; }
         
         .error-msg {
             color: var(--vintage-red);
@@ -131,11 +125,9 @@
             transition: opacity 0.3s;
         }
         
-        .error-msg.show {
-            opacity: 1;
-        }
+        .error-msg.show { opacity: 1; }
         
-        /* Main Content Styles */
+        /* Main Content */
         .content-wrapper {
             max-width: 800px;
             margin: 0 auto;
@@ -150,25 +142,26 @@
         }
         
         h1 {
-            font-family: 'Stylebender', serif;
+            font-family: 'Stylebender', Georgia, serif;
             font-size: 2.8rem;
             color: var(--black);
             margin-bottom: 0.5rem;
             font-weight: normal;
+            letter-spacing: 0.03em;
         }
         
         .subtitle {
             font-family: 'Roboto Mono', monospace;
-            font-size: 0.85rem;
+            font-size: 0.8rem;
+            color: var(--black);
             text-transform: uppercase;
-            letter-spacing: 3px;
+            letter-spacing: 0.2em;
             text-decoration: underline;
-            text-decoration-color: var(--vintage-red);
             text-underline-offset: 4px;
         }
         
         h2 {
-            font-family: 'Stylebender', serif;
+            font-family: 'Stylebender', Georgia, serif;
             font-size: 1.8rem;
             color: var(--black);
             margin: 2.5rem 0 1rem 0;
@@ -177,32 +170,19 @@
         
         h3 {
             font-family: 'Roboto Mono', monospace;
-            font-size: 0.9rem;
+            font-size: 0.85rem;
+            font-weight: 500;
             text-transform: uppercase;
-            letter-spacing: 2px;
-            text-decoration: underline;
-            text-decoration-color: var(--vintage-red);
-            text-underline-offset: 4px;
-            margin: 1.5rem 0 0.75rem 0;
+            letter-spacing: 0.15em;
+            color: var(--black);
+            margin: 30px 0 15px 0;
         }
         
-        p {
-            margin-bottom: 1rem;
-            font-size: 0.95rem;
-        }
+        p { margin-bottom: 1rem; }
         
-        ul, ol {
-            margin: 0.5rem 0 1rem 1.5rem;
-        }
-        
-        li {
-            margin-bottom: 0.5rem;
-            font-size: 0.95rem;
-        }
-        
-        li::marker {
-            color: var(--vintage-red);
-        }
+        ul, ol { margin: 15px 0 25px 25px; }
+        li { margin-bottom: 10px; padding-left: 8px; }
+        li::marker { color: var(--black); }
         
         .callout {
             background: var(--sage);
@@ -212,15 +192,8 @@
             margin: 1.5rem 0;
         }
         
-        .callout h3 {
-            color: var(--sand-light);
-            text-decoration-color: var(--vintage-red);
-            margin-top: 0;
-        }
-        
-        .callout p, .callout li {
-            color: var(--sand-light);
-        }
+        .callout h3 { color: var(--sand-light); margin-top: 0; }
+        .callout p, .callout li { color: var(--sand-light); }
         
         .birthday-box {
             background: var(--sand);
@@ -231,7 +204,7 @@
         }
         
         .birthday-box .date {
-            font-family: 'Stylebender', serif;
+            font-family: 'Stylebender', Georgia, serif;
             font-size: 1.5rem;
             color: var(--black);
         }
@@ -259,9 +232,7 @@
             border-bottom: 1px solid var(--sand);
         }
         
-        tr:nth-child(even) {
-            background: var(--sand-light);
-        }
+        tr:nth-child(even) { background: var(--sand-light); }
         
         .emphasis {
             font-family: 'StylebenderOrnate', serif;
@@ -291,19 +262,9 @@
             margin: 1.5rem 0;
         }
         
-        .checklist li {
-            list-style: none;
-            position: relative;
-            padding-left: 1.5rem;
-            margin-bottom: 0.75rem;
-        }
-        
-        .checklist li::before {
-            content: "☐";
-            position: absolute;
-            left: 0;
-            color: var(--sage);
-        }
+        .checklist ul { list-style: none; margin-left: 0; }
+        .checklist li { position: relative; padding-left: 1.5rem; margin-bottom: 0.75rem; }
+        .checklist li::before { content: "☐"; position: absolute; left: 0; color: var(--sage); }
         
         footer {
             text-align: center;
@@ -311,22 +272,23 @@
             padding-top: 2rem;
             border-top: 2px solid var(--sand);
             font-size: 0.85rem;
-            color: var(--black);
         }
         
-        strong {
-            font-weight: 600;
-        }
+        strong { font-weight: 600; }
         
         .section-divider {
             height: 2px;
             background: linear-gradient(to right, transparent, var(--sand), transparent);
             margin: 2rem 0;
         }
+        
+        @media (max-width: 600px) {
+            h1 { font-size: 2.2rem; }
+            .content-wrapper { padding: 2rem 1rem; }
+        }
     </style>
 </head>
 <body>
-    <!-- Password Gate -->
     <div id="password-gate">
         <div class="gate-container">
             <div class="gate-logo">Awaken Academy</div>
@@ -339,7 +301,6 @@
         </div>
     </div>
     
-    <!-- Main Content -->
     <div id="main-content" style="display: none;">
         <div class="content-wrapper">
             <header>
@@ -524,41 +485,13 @@
                     </tr>
                 </thead>
                 <tbody>
-                    <tr>
-                        <td>Monday</td>
-                        <td>Moon/Mani</td>
-                        <td>Emotional calm, sleep quality, psychic quiet</td>
-                    </tr>
-                    <tr>
-                        <td>Tuesday</td>
-                        <td>Tyr</td>
-                        <td>Boundaries, protection, rules enforcement</td>
-                    </tr>
-                    <tr>
-                        <td>Wednesday</td>
-                        <td>Odin</td>
-                        <td>Intelligence, dreams, communication, insight</td>
-                    </tr>
-                    <tr>
-                        <td>Thursday</td>
-                        <td>Thor</td>
-                        <td>Strength, defense, resilience, momentum</td>
-                    </tr>
-                    <tr>
-                        <td>Friday</td>
-                        <td>Freya</td>
-                        <td>Abundance, prosperity, love, attraction</td>
-                    </tr>
-                    <tr>
-                        <td>Saturday</td>
-                        <td>—</td>
-                        <td>Cleansing day — cleaning IS the offering</td>
-                    </tr>
-                    <tr>
-                        <td>Sunday</td>
-                        <td>Sun/Sol</td>
-                        <td>Activation, identity, vitality, joy</td>
-                    </tr>
+                    <tr><td>Monday</td><td>Moon/Mani</td><td>Emotional calm, sleep quality, psychic quiet</td></tr>
+                    <tr><td>Tuesday</td><td>Tyr</td><td>Boundaries, protection, rules enforcement</td></tr>
+                    <tr><td>Wednesday</td><td>Odin</td><td>Intelligence, dreams, communication, insight</td></tr>
+                    <tr><td>Thursday</td><td>Thor</td><td>Strength, defense, resilience, momentum</td></tr>
+                    <tr><td>Friday</td><td>Freya</td><td>Abundance, prosperity, love, attraction</td></tr>
+                    <tr><td>Saturday</td><td>—</td><td>Cleansing day — cleaning IS the offering</td></tr>
+                    <tr><td>Sunday</td><td>Sun/Sol</td><td>Activation, identity, vitality, joy</td></tr>
                 </tbody>
             </table>
             
@@ -579,7 +512,7 @@ Each day of the week is named for a Norse god or goddess:
 
 For each day, please tell me:
 1. Which Norse deity the day is named for and their domain
-2. How giving an offering on that day affects what my home spirit provides (protection, abundance, clarity, etc.)
+2. How giving an offering on that day affects what my home spirit provides
 3. What types of situations or needs each day is best suited for
 4. Any practical suggestions for aligning my offerings with that day's energy
 
@@ -612,7 +545,6 @@ I give offerings to my home spirit [INSERT: weekly/twice monthly] and want to ch
     </div>
     
     <script>
-        // Simple hash function for password verification
         function simpleHash(str) {
             let hash = 0;
             for (let i = 0; i < str.length; i++) {
@@ -623,22 +555,17 @@ I give offerings to my home spirit [INSERT: weekly/twice monthly] and want to ch
             return hash;
         }
         
-        // Password hash (4elements)
         const correctHash = 493309227;
         
         function checkPassword() {
             const input = document.getElementById('password-input').value;
-            const inputHash = simpleHash(input);
-            
-            if (inputHash === correctHash) {
+            if (simpleHash(input) === correctHash) {
                 sessionStorage.setItem('authenticated', 'true');
                 showContent();
             } else {
                 document.getElementById('error-msg').classList.add('show');
                 document.getElementById('password-input').value = '';
-                setTimeout(() => {
-                    document.getElementById('error-msg').classList.remove('show');
-                }, 3000);
+                setTimeout(() => { document.getElementById('error-msg').classList.remove('show'); }, 3000);
             }
         }
         
@@ -647,16 +574,10 @@ I give offerings to my home spirit [INSERT: weekly/twice monthly] and want to ch
             document.getElementById('main-content').style.display = 'block';
         }
         
-        // Check if already authenticated
-        if (sessionStorage.getItem('authenticated') === 'true') {
-            showContent();
-        }
+        if (sessionStorage.getItem('authenticated') === 'true') { showContent(); }
         
-        // Allow Enter key to submit
         document.getElementById('password-input').addEventListener('keypress', function(e) {
-            if (e.key === 'Enter') {
-                checkPassword();
-            }
+            if (e.key === 'Enter') { checkPassword(); }
         });
     </script>
 </body>
